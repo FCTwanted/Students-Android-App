@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">StudentApp</string>
+    <string name="student_page__name_header">Nombre</string>
+    <string name="student_page__email_header">Email</string>
+    <string name="student_page__center_header">Centro</string>
+    <string name="student_page__city_header">Ciudad</string>
+    <string name="student_page__tutor_header">Tutor</string>
+    <string name="student_page__blank_space">" "</string>
+    <string name="student_page__of_preposition">de</string>
+    <string name="student_detail__close">Cerrar</string>
+    <string name="student_detail__formation">Formación</string>
+    <string name="student_detail__center">Centro</string>
+    <string name="student_detail__vacation">Vacaciones</string>
+    <string name="student_detail__unknown">Sin información</string>
+</resources>

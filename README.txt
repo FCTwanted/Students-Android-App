@@ -1,0 +1,1 @@
+Descripción: Aplicación móvil para consultar los días de prácticas y de vacaciones de estudiantes de un Bootcamp.

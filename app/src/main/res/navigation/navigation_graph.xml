@@ -1,0 +1,33 @@
+<!-- res/navigation/navigation_graph.xml -->
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/navigation_graph"
+    app:startDestination="@id/navigationFragmentStudentList">
+
+    <fragment
+        android:id="@+id/navigationFragmentStudentList"
+        android:name="studentsapp.fragments.StudentSlideFragment"
+        android:label="Lista de alumnos">
+        <action
+            android:id="@+id/action_navigationFragmentStudentList_to_navigationFragmentStudentDetail"
+            app:destination="@id/navigationFragmentStudentDetail" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/navigationFragmentStudentPage"
+        android:name="studentsapp.fragments.StudentPagerFragment"
+        android:label="Detalle del alumno">
+        <argument
+            android:name="studentId"
+            app:argType="string" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/navigationFragmentStudentDetail"
+        android:name="studentsapp.fragments.StudentDetailFragment"
+        android:label="Asistencia">
+        <argument
+            android:name="studentId"
+            app:argType="string" />
+    </fragment>
+</navigation>

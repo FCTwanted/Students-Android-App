@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    tools:context=".fragments.StudentPagerFragment">
+
+    <ImageView
+        android:id="@+id/studentImgProfile"
+        android:layout_width="150dp"
+        android:layout_height="150dp"
+        android:layout_marginTop="100dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/studentLabelNameHeader"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="40dp"
+        android:layout_marginTop="10dp"
+        android:focusable="false"
+        android:focusableInTouchMode="false"
+        android:text="@string/student_page__name_header"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/studentImgProfile" />
+
+    <TextView
+        android:id="@+id/studentLabelName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:layout_constraintTop_toBottomOf="@id/studentLabelNameHeader"
+        app:layout_constraintStart_toStartOf="@id/studentLabelNameHeader"
+        android:textSize="18sp"
+        android:textStyle="bold"/>
+
+    <TextView
+        android:id="@+id/studentLabelEmailHeader"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:focusable="false"
+        android:focusableInTouchMode="false"
+        android:text="@string/student_page__email_header"
+        app:layout_constraintStart_toStartOf="@id/studentLabelName"
+        app:layout_constraintTop_toBottomOf="@id/studentLabelName" />
+
+    <TextView
+        android:id="@+id/studentLabelEmail"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:layout_constraintTop_toBottomOf="@id/studentLabelEmailHeader"
+        app:layout_constraintStart_toStartOf="@id/studentLabelEmailHeader"
+        android:textSize="18sp"
+        android:textStyle="bold"/>
+
+    <TextView
+        android:id="@+id/studentLabelCenterHeader"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:focusable="false"
+        android:focusableInTouchMode="false"
+        android:text="@string/student_page__center_header"
+        app:layout_constraintStart_toStartOf="@id/studentLabelEmail"
+        app:layout_constraintTop_toBottomOf="@id/studentLabelEmail" />
+
+    <TextView
+        android:id="@+id/studentLabelCenter"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:layout_constraintTop_toBottomOf="@id/studentLabelCenterHeader"
+        app:layout_constraintStart_toStartOf="@id/studentLabelCenterHeader"
+        android:textSize="18sp"
+        android:textStyle="bold"/>
+
+    <TextView
+        android:id="@+id/studentLabelCityHeader"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:focusable="false"
+        android:focusableInTouchMode="false"
+        android:text="@string/student_page__city_header"
+        app:layout_constraintStart_toStartOf="@id/studentLabelCenter"
+        app:layout_constraintTop_toBottomOf="@id/studentLabelCenter" />
+
+    <TextView
+        android:id="@+id/studentLabelCity"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:layout_constraintTop_toBottomOf="@id/studentLabelCityHeader"
+        app:layout_constraintStart_toStartOf="@id/studentLabelCityHeader"
+        android:textSize="18sp"
+        android:textStyle="bold"/>
+
+    <TextView
+        android:id="@+id/studentLabelTutorHeader"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:focusable="false"
+        android:focusableInTouchMode="false"
+        android:text="@string/student_page__tutor_header"
+        app:layout_constraintStart_toStartOf="@id/studentLabelCity"
+        app:layout_constraintTop_toBottomOf="@id/studentLabelCity" />
+
+    <TextView
+        android:id="@+id/studentLabelTutor"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:layout_constraintTop_toBottomOf="@id/studentLabelTutorHeader"
+        app:layout_constraintStart_toStartOf="@id/studentLabelTutorHeader"
+        android:textSize="18sp"
+        android:textStyle="bold"/>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
